@@ -1,15 +1,15 @@
-# ADR\-000 Storage and Format of ADRs
+# ADR\-000 [SUPERSEDED\-001] Storage and Format of ADRs
 
 |  |  |
 | --- | --- |
 | Name | ADR-000 Storage and Format of ADRs |
-| Status | Ratified |
+| Status | Superseded |
 | Date Proposed | 2024-2-29 |
 | Date Ratified | 2024-03-29 |
 | Confidence | 6 |
-| Proposed by | @Hunter DeMeyer |
-| Decided by | @Hunter DeMeyer@Joe Leigh@Nils Oberg |
-| Reviewed by | @Joe Leigh@Nils Oberg |
+| Proposed by | Hunter DeMeyer |
+| Decided by | Hunter DeMeyer, Joe Leigh, Nils Oberg |
+| Reviewed by | Joe Leigh, Nils Oberg |
 
 ---
 
@@ -52,6 +52,12 @@ Confluence will be a permanent budget item and we will be subjected to price inc
 ### Risks
 
 ADRs would need to be migrated if funding for Confluence goes away. This would likely involve manually copying to the new solution.
+
+## Related ADRs
+
+| **ADR** | **Relationship** |
+| --- | --- |
+| ADR\-001 Storage and Format of ADRs | This ADR is superseded by ADR\-001 |
 
 ## References
 
